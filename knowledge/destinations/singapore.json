@@ -238,8 +238,8 @@
   "tier": 1,
   "version": "2.0.0",
   "reviewedBy": "Klar autonomous knowledge pipeline (measured climate + cited sources)",
-  "reviewedAt": "2026-11-23",
-  "nextReviewAt": "2027-02-21",
+  "reviewedAt": "2026-11-30",
+  "nextReviewAt": "2027-02-28",
   "sources": [
     {
       "id": "klar-knowledge-pack-2026",
@@ -266,25 +266,11 @@
       "freshness": "current"
     },
     {
-      "id": "wikivoyage-singapore",
-      "sourceType": "licensed-data-provider",
-      "sourceName": "Wikivoyage: Singapore",
-      "sourceUrl": "https://en.wikivoyage.org/wiki/Singapore",
-      "accessedAt": "2026-11-16",
-      "applicableFields": [
-        "idealTraveller",
-        "tradeOffs",
-        "practicalWarnings"
-      ],
-      "reliability": "medium",
-      "freshness": "current"
-    },
-    {
       "id": "open-meteo-singapore",
       "sourceType": "meteorological-service",
       "sourceName": "Open-Meteo ERA5 archive, 2021-01-01–2025-12-31, station Singapore",
       "sourceUrl": "https://open-meteo.com/",
-      "accessedAt": "2026-11-23",
+      "accessedAt": "2026-11-30",
       "applicableFields": [
         "monthlyIntelligence.temperatureBand",
         "monthlyIntelligence.rainfall",
@@ -298,10 +284,24 @@
       "sourceType": "licensed-data-provider",
       "sourceName": "Wikipedia: Singapore",
       "sourceUrl": "https://en.wikipedia.org/wiki/Singapore",
-      "accessedAt": "2026-11-23",
+      "accessedAt": "2026-11-30",
       "applicableFields": [
         "summary",
         "positioningLine"
+      ],
+      "reliability": "medium",
+      "freshness": "current"
+    },
+    {
+      "id": "wikivoyage-singapore",
+      "sourceType": "licensed-data-provider",
+      "sourceName": "Wikivoyage: Singapore",
+      "sourceUrl": "https://en.wikivoyage.org/wiki/Singapore",
+      "accessedAt": "2026-11-30",
+      "applicableFields": [
+        "idealTraveller",
+        "tradeOffs",
+        "practicalWarnings"
       ],
       "reliability": "medium",
       "freshness": "current"

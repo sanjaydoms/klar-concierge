@@ -236,8 +236,8 @@
   "tier": 1,
   "version": "2.0.0",
   "reviewedBy": "Klar autonomous knowledge pipeline (measured climate + cited sources)",
-  "reviewedAt": "2026-11-23",
-  "nextReviewAt": "2027-02-21",
+  "reviewedAt": "2026-11-30",
+  "nextReviewAt": "2027-02-28",
   "sources": [
     {
       "id": "klar-knowledge-pack-2026",
@@ -264,17 +264,17 @@
       "freshness": "current"
     },
     {
-      "id": "wikivoyage-uzbekistan",
-      "sourceType": "licensed-data-provider",
-      "sourceName": "Wikivoyage: Uzbekistan",
-      "sourceUrl": "https://en.wikivoyage.org/wiki/Uzbekistan",
-      "accessedAt": "2026-10-26",
+      "id": "open-meteo-uzbekistan",
+      "sourceType": "meteorological-service",
+      "sourceName": "Open-Meteo ERA5 archive, 2021-01-01–2025-12-31, station Tashkent",
+      "sourceUrl": "https://open-meteo.com/",
+      "accessedAt": "2026-11-30",
       "applicableFields": [
-        "idealTraveller",
-        "tradeOffs",
-        "practicalWarnings"
+        "monthlyIntelligence.temperatureBand",
+        "monthlyIntelligence.rainfall",
+        "monthlyIntelligence.humidity"
       ],
-      "reliability": "medium",
+      "reliability": "high",
       "freshness": "current"
     },
     {
@@ -282,7 +282,7 @@
       "sourceType": "licensed-data-provider",
       "sourceName": "Wikipedia: Uzbekistan",
       "sourceUrl": "https://en.wikipedia.org/wiki/Uzbekistan",
-      "accessedAt": "2026-11-16",
+      "accessedAt": "2026-11-30",
       "applicableFields": [
         "summary",
         "positioningLine"
@@ -291,17 +291,17 @@
       "freshness": "current"
     },
     {
-      "id": "open-meteo-uzbekistan",
-      "sourceType": "meteorological-service",
-      "sourceName": "Open-Meteo ERA5 archive, 2021-01-01–2025-12-31, station Tashkent",
-      "sourceUrl": "https://open-meteo.com/",
-      "accessedAt": "2026-11-23",
+      "id": "wikivoyage-uzbekistan",
+      "sourceType": "licensed-data-provider",
+      "sourceName": "Wikivoyage: Uzbekistan",
+      "sourceUrl": "https://en.wikivoyage.org/wiki/Uzbekistan",
+      "accessedAt": "2026-11-30",
       "applicableFields": [
-        "monthlyIntelligence.temperatureBand",
-        "monthlyIntelligence.rainfall",
-        "monthlyIntelligence.humidity"
+        "idealTraveller",
+        "tradeOffs",
+        "practicalWarnings"
       ],
-      "reliability": "high",
+      "reliability": "medium",
       "freshness": "current"
     }
   ]

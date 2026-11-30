@@ -241,8 +241,8 @@
   "tier": 1,
   "version": "2.0.0",
   "reviewedBy": "Klar autonomous knowledge pipeline (measured climate + cited sources)",
-  "reviewedAt": "2026-11-23",
-  "nextReviewAt": "2027-02-21",
+  "reviewedAt": "2026-11-30",
+  "nextReviewAt": "2027-02-28",
   "sources": [
     {
       "id": "klar-knowledge-pack-2026",
@@ -283,20 +283,6 @@
       "freshness": "current"
     },
     {
-      "id": "open-meteo-himachal-pradesh",
-      "sourceType": "meteorological-service",
-      "sourceName": "Open-Meteo ERA5 archive, 2021-01-01–2025-12-31, station Manali",
-      "sourceUrl": "https://open-meteo.com/",
-      "accessedAt": "2026-11-23",
-      "applicableFields": [
-        "monthlyIntelligence.temperatureBand",
-        "monthlyIntelligence.rainfall",
-        "monthlyIntelligence.humidity"
-      ],
-      "reliability": "high",
-      "freshness": "current"
-    },
-    {
       "id": "wikipedia-himachal-pradesh",
       "sourceType": "licensed-data-provider",
       "sourceName": "Wikipedia: Himachal Pradesh",
@@ -307,6 +293,20 @@
         "positioningLine"
       ],
       "reliability": "medium",
+      "freshness": "current"
+    },
+    {
+      "id": "open-meteo-himachal-pradesh",
+      "sourceType": "meteorological-service",
+      "sourceName": "Open-Meteo ERA5 archive, 2021-01-01–2025-12-31, station Manali",
+      "sourceUrl": "https://open-meteo.com/",
+      "accessedAt": "2026-11-30",
+      "applicableFields": [
+        "monthlyIntelligence.temperatureBand",
+        "monthlyIntelligence.rainfall",
+        "monthlyIntelligence.humidity"
+      ],
+      "reliability": "high",
       "freshness": "current"
     }
   ]
