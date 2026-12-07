@@ -236,8 +236,8 @@
   "tier": 1,
   "version": "2.0.0",
   "reviewedBy": "Klar autonomous knowledge pipeline (measured climate + cited sources)",
-  "reviewedAt": "2026-11-30",
-  "nextReviewAt": "2027-02-28",
+  "reviewedAt": "2026-12-07",
+  "nextReviewAt": "2027-03-07",
   "sources": [
     {
       "id": "klar-knowledge-pack-2026",
@@ -264,20 +264,6 @@
       "freshness": "current"
     },
     {
-      "id": "open-meteo-bhutan",
-      "sourceType": "meteorological-service",
-      "sourceName": "Open-Meteo ERA5 archive, 2021-01-01–2025-12-31, station Thimphu",
-      "sourceUrl": "https://open-meteo.com/",
-      "accessedAt": "2026-11-30",
-      "applicableFields": [
-        "monthlyIntelligence.temperatureBand",
-        "monthlyIntelligence.rainfall",
-        "monthlyIntelligence.humidity"
-      ],
-      "reliability": "high",
-      "freshness": "current"
-    },
-    {
       "id": "wikipedia-bhutan",
       "sourceType": "licensed-data-provider",
       "sourceName": "Wikipedia: Bhutan",
@@ -291,11 +277,25 @@
       "freshness": "current"
     },
     {
+      "id": "open-meteo-bhutan",
+      "sourceType": "meteorological-service",
+      "sourceName": "Open-Meteo ERA5 archive, 2021-01-01–2025-12-31, station Thimphu",
+      "sourceUrl": "https://open-meteo.com/",
+      "accessedAt": "2026-12-07",
+      "applicableFields": [
+        "monthlyIntelligence.temperatureBand",
+        "monthlyIntelligence.rainfall",
+        "monthlyIntelligence.humidity"
+      ],
+      "reliability": "high",
+      "freshness": "current"
+    },
+    {
       "id": "wikivoyage-bhutan",
       "sourceType": "licensed-data-provider",
       "sourceName": "Wikivoyage: Bhutan",
       "sourceUrl": "https://en.wikivoyage.org/wiki/Bhutan",
-      "accessedAt": "2026-11-30",
+      "accessedAt": "2026-12-07",
       "applicableFields": [
         "idealTraveller",
         "tradeOffs",
